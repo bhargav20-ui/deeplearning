@@ -1,0 +1,24 @@
+# Python environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets and generated outputs
+data/
+datasets/
+outputs/
+results/
+*.h5
+*.keras
+*.pb
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
