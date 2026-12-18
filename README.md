@@ -6,13 +6,13 @@ A collection of Jupyter notebooks covering introductory neural networks and comm
 
 | Topic | Notebook |
 |---|---|
-| Perceptrons and logic gates | `and_gate_hardcoded.ipynb`, `and_gate_rdm.ipynb`, `and_gate_trained_perceptron.ipynb` |
-| OR gate | `or_gate_hardcoded.ipynb`, `or_gate_rdm.ipynb` |
-| XOR gate | `xor_gate_RI.ipynb` |
-| Threshold activation | `thresholdfn.ipynb` |
-| CNN architectures | `LeNet5.ipynb`, `AlexNet.ipynb`, `VGG.ipynb` |
-| Autoencoders | `Autoencoders.ipynb`, `Denoising_Autoencoder.ipynb`, `Regularized_Deep_Autoencoder.ipynb` |
-| Sequence models | `RNN_Test_Classification.ipynb`, `LSTM_Text_Classification.ipynb` |
+| Perceptrons and logic gates | [and_gate_hardcoded.ipynb](and_gate_hardcoded.ipynb), [and_gate_rdm.ipynb](and_gate_rdm.ipynb), [and_gate_trained_perceptron.ipynb](and_gate_trained_perceptron.ipynb) |
+| OR gate | [or_gate_hardcoded.ipynb](or_gate_hardcoded.ipynb), [or_gate_rdm.ipynb](or_gate_rdm.ipynb) |
+| XOR gate | [xor_gate_RI.ipynb](xor_gate_RI.ipynb) |
+| Threshold activation | [thresholdfn.ipynb](thresholdfn.ipynb) |
+| CNN architectures | [LeNet5.ipynb](LeNet5.ipynb), [AlexNet.ipynb](AlexNet.ipynb), [VGG.ipynb](VGG.ipynb) |
+| Autoencoders | [Autoencoders.ipynb](Autoencoders.ipynb), [Denoising_Autoencoder.ipynb](Denoising_Autoencoder.ipynb), [Regularized_Deep_Autoencoder.ipynb](Regularized_Deep_Autoencoder.ipynb) |
+| Sequence models | [RNN_Test_Classification.ipynb](RNN_Test_Classification.ipynb), [LSTM_Text_Classification.ipynb](LSTM_Text_Classification.ipynb) |
 
 ## Run locally
 
@@ -46,6 +46,8 @@ Open the notebook you want to study and select the environment's Python kernel. 
 - Keep downloaded datasets outside Git unless redistribution is explicitly permitted.
 - Update local paths in the notebook rather than committing machine-specific paths.
 - Run all cells from top to bottom after restarting the kernel to verify reproducibility.
+
+Run `python check_notebooks.py` to check the catalogue and notebook structure without executing any cells.
 
 ## Notes
 
